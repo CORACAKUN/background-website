@@ -1,5 +1,5 @@
 {
-  "totalVisits": 20,
+  "totalVisits": 21,
   "backgrounds": {
     "constellation-field": {
       "title": "Constellation Field",
@@ -91,9 +91,32 @@
       "path": "/background/particles/flow-field/index.html",
       "visits": 1,
       "lastVisitAt": "2026-10-24T14:30:59.323Z"
+    },
+    "smoke-ribbons": {
+      "title": "smoke-ribbons",
+      "category": "fluid",
+      "path": "/background/fluid/smoke-ribbons/index.html",
+      "visits": 1,
+      "lastVisitAt": "2026-12-04T03:49:44.407Z"
     }
   },
   "latest": [
+    {
+      "slug": "smoke-ribbons",
+      "title": "smoke-ribbons",
+      "category": "fluid",
+      "path": "/background/fluid/smoke-ribbons/index.html",
+      "visitorId": "bd86f7e8-1681-44b9-9ae7-4d37e04f5161",
+      "embedded": false,
+      "visitedAt": "2026-12-04T03:49:44.407Z",
+      "publicInfo": {
+        "language": "en-US",
+        "timezone": "Asia/Manila",
+        "screen": "360x800",
+        "referrer": "https://experimental-self.vercel.app/",
+        "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36"
+      }
+    },
     {
       "slug": "star-tunnel",
       "title": "Star Tunnel",
