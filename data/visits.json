@@ -1,5 +1,5 @@
 {
-  "totalVisits": 61,
+  "totalVisits": 62,
   "backgrounds": {
     "constellation-field": {
       "title": "Constellation Field",
@@ -40,8 +40,8 @@
       "title": "Neon Fluid",
       "category": "fluid",
       "path": "/background/fluid/neon-fluid/index.html",
-      "visits": 1,
-      "lastVisitAt": "2026-08-26T16:51:56.180Z"
+      "visits": 2,
+      "lastVisitAt": "2026-12-30T07:18:42.377Z"
     },
     "cosmic-dust": {
       "title": "Cosmic Dust",
@@ -269,6 +269,22 @@
     }
   },
   "latest": [
+    {
+      "slug": "neon-fluid",
+      "title": "Neon Fluid",
+      "category": "fluid",
+      "path": "/background/fluid/neon-fluid/index.html",
+      "visitorId": "8785ac56-589b-4f6b-bd60-aa853639ad86",
+      "embedded": false,
+      "visitedAt": "2026-12-30T07:18:42.377Z",
+      "publicInfo": {
+        "language": "zh-CN",
+        "timezone": "Asia/Shanghai",
+        "screen": "1920x1080",
+        "referrer": "https://experimental-self.vercel.app/",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+      }
+    },
     {
       "slug": "voronoi-cells",
       "title": "Voronoi Cells",
