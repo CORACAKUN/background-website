@@ -1,5 +1,5 @@
 {
-  "totalVisits": 30,
+  "totalVisits": 31,
   "backgrounds": {
     "constellation-field": {
       "title": "Constellation Field",
@@ -131,11 +131,27 @@
       "title": "Piston Engine",
       "category": "geometry",
       "path": "/background/geometry/piston-engine/index.html",
-      "visits": 1,
-      "lastVisitAt": "2026-12-30T07:14:48.927Z"
+      "visits": 2,
+      "lastVisitAt": "2026-12-30T07:14:58.194Z"
     }
   },
   "latest": [
+    {
+      "slug": "piston-engine",
+      "title": "Piston Engine",
+      "category": "geometry",
+      "path": "/background/geometry/piston-engine/index.html",
+      "visitorId": "8785ac56-589b-4f6b-bd60-aa853639ad86",
+      "embedded": false,
+      "visitedAt": "2026-12-30T07:14:58.194Z",
+      "publicInfo": {
+        "language": "zh-CN",
+        "timezone": "Asia/Shanghai",
+        "screen": "1920x1080",
+        "referrer": "https://experimental-self.vercel.app/",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+      }
+    },
     {
       "slug": "piston-engine",
       "title": "Piston Engine",
