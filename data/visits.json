@@ -1,5 +1,5 @@
 {
-  "totalVisits": 47,
+  "totalVisits": 48,
   "backgrounds": {
     "constellation-field": {
       "title": "Constellation Field",
@@ -203,9 +203,32 @@
       "path": "/background/nature/weather-system/index.html",
       "visits": 1,
       "lastVisitAt": "2026-12-30T07:17:24.939Z"
+    },
+    "generative-kaleidoscope": {
+      "title": "generative-kaleidoscope",
+      "category": "geometry",
+      "path": "/background/geometry/generative-kaleidoscope/index.html",
+      "visits": 1,
+      "lastVisitAt": "2026-12-30T07:17:29.447Z"
     }
   },
   "latest": [
+    {
+      "slug": "generative-kaleidoscope",
+      "title": "generative-kaleidoscope",
+      "category": "geometry",
+      "path": "/background/geometry/generative-kaleidoscope/index.html",
+      "visitorId": "8785ac56-589b-4f6b-bd60-aa853639ad86",
+      "embedded": false,
+      "visitedAt": "2026-12-30T07:17:29.447Z",
+      "publicInfo": {
+        "language": "zh-CN",
+        "timezone": "Asia/Shanghai",
+        "screen": "1920x1080",
+        "referrer": "https://experimental-self.vercel.app/",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+      }
+    },
     {
       "slug": "weather-system",
       "title": "weather-system",
