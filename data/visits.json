@@ -1,5 +1,5 @@
 {
-  "totalVisits": 59,
+  "totalVisits": 60,
   "backgrounds": {
     "constellation-field": {
       "title": "Constellation Field",
@@ -252,9 +252,32 @@
       "path": "/background/particles/magnetic-typography/index.html",
       "visits": 2,
       "lastVisitAt": "2026-12-30T07:18:31.762Z"
+    },
+    "firefly-garden": {
+      "title": "Firefly Garden",
+      "category": "nature",
+      "path": "/background/nature/firefly-garden/index.html",
+      "visits": 1,
+      "lastVisitAt": "2026-12-30T07:18:34.911Z"
     }
   },
   "latest": [
+    {
+      "slug": "firefly-garden",
+      "title": "Firefly Garden",
+      "category": "nature",
+      "path": "/background/nature/firefly-garden/index.html",
+      "visitorId": "8785ac56-589b-4f6b-bd60-aa853639ad86",
+      "embedded": false,
+      "visitedAt": "2026-12-30T07:18:34.911Z",
+      "publicInfo": {
+        "language": "zh-CN",
+        "timezone": "Asia/Shanghai",
+        "screen": "1920x1080",
+        "referrer": "https://experimental-self.vercel.app/",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+      }
+    },
     {
       "slug": "magnetic-typography",
       "title": "Magnetic Typography",
