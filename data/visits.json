@@ -1,5 +1,5 @@
 {
-  "totalVisits": 51,
+  "totalVisits": 52,
   "backgrounds": {
     "constellation-field": {
       "title": "Constellation Field",
@@ -103,8 +103,8 @@
       "title": "crystal-growth",
       "category": "nature",
       "path": "/background/nature/crystal-growth/index.html",
-      "visits": 3,
-      "lastVisitAt": "2026-12-30T07:17:41.420Z"
+      "visits": 4,
+      "lastVisitAt": "2026-12-30T07:17:47.729Z"
     },
     "lava-lamp": {
       "title": "lava-lamp",
@@ -227,6 +227,22 @@
     }
   },
   "latest": [
+    {
+      "slug": "crystal-growth",
+      "title": "crystal-growth",
+      "category": "nature",
+      "path": "/background/nature/crystal-growth/index.html",
+      "visitorId": "8785ac56-589b-4f6b-bd60-aa853639ad86",
+      "embedded": false,
+      "visitedAt": "2026-12-30T07:17:47.729Z",
+      "publicInfo": {
+        "language": "zh-CN",
+        "timezone": "Asia/Shanghai",
+        "screen": "1920x1080",
+        "referrer": "https://experimental-self.vercel.app/",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+      }
+    },
     {
       "slug": "crystal-growth",
       "title": "crystal-growth",
