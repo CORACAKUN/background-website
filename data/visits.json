@@ -1,12 +1,12 @@
 {
-  "totalVisits": 70,
+  "totalVisits": 71,
   "backgrounds": {
     "constellation-field": {
       "title": "Constellation Field",
       "category": "space",
       "path": "/background/space/constellation-field/index.html",
-      "visits": 1,
-      "lastVisitAt": "2026-08-26T16:02:33.621Z"
+      "visits": 2,
+      "lastVisitAt": "2026-12-30T07:19:37.173Z"
     },
     "aurora": {
       "title": "Aurora",
@@ -297,6 +297,22 @@
     }
   },
   "latest": [
+    {
+      "slug": "constellation-field",
+      "title": "Constellation Field",
+      "category": "space",
+      "path": "/background/space/constellation-field/index.html",
+      "visitorId": "8785ac56-589b-4f6b-bd60-aa853639ad86",
+      "embedded": false,
+      "visitedAt": "2026-12-30T07:19:37.173Z",
+      "publicInfo": {
+        "language": "zh-CN",
+        "timezone": "Asia/Shanghai",
+        "screen": "1920x1080",
+        "referrer": "https://experimental-self.vercel.app/",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+      }
+    },
     {
       "slug": "dot-field",
       "title": "Dot Field",
