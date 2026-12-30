@@ -1,5 +1,5 @@
 {
-  "totalVisits": 67,
+  "totalVisits": 68,
   "backgrounds": {
     "constellation-field": {
       "title": "Constellation Field",
@@ -19,8 +19,8 @@
       "title": "Wave Grid",
       "category": "geometry",
       "path": "/background/geometry/wave-grid/index.html",
-      "visits": 5,
-      "lastVisitAt": "2026-12-30T07:13:32.159Z"
+      "visits": 6,
+      "lastVisitAt": "2026-12-30T07:19:18.487Z"
     },
     "dot-field": {
       "title": "Dot Field",
@@ -290,6 +290,22 @@
     }
   },
   "latest": [
+    {
+      "slug": "wave-grid",
+      "title": "Wave Grid",
+      "category": "geometry",
+      "path": "/background/geometry/wave-grid/index.html",
+      "visitorId": "8785ac56-589b-4f6b-bd60-aa853639ad86",
+      "embedded": false,
+      "visitedAt": "2026-12-30T07:19:18.487Z",
+      "publicInfo": {
+        "language": "zh-CN",
+        "timezone": "Asia/Shanghai",
+        "screen": "1920x1080",
+        "referrer": "https://experimental-self.vercel.app/",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+      }
+    },
     {
       "slug": "black-hole",
       "title": "Black Hole",
