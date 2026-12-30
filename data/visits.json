@@ -1,5 +1,5 @@
 {
-  "totalVisits": 49,
+  "totalVisits": 50,
   "backgrounds": {
     "constellation-field": {
       "title": "Constellation Field",
@@ -217,9 +217,32 @@
       "path": "/background/geometry/circuit-board/index.html",
       "visits": 1,
       "lastVisitAt": "2026-12-30T07:17:34.520Z"
+    },
+    "paper-cut-layers": {
+      "title": "paper-cut-layers",
+      "category": "nature",
+      "path": "/background/nature/paper-cut-layers/index.html",
+      "visits": 1,
+      "lastVisitAt": "2026-12-30T07:17:38.077Z"
     }
   },
   "latest": [
+    {
+      "slug": "paper-cut-layers",
+      "title": "paper-cut-layers",
+      "category": "nature",
+      "path": "/background/nature/paper-cut-layers/index.html",
+      "visitorId": "8785ac56-589b-4f6b-bd60-aa853639ad86",
+      "embedded": false,
+      "visitedAt": "2026-12-30T07:17:38.077Z",
+      "publicInfo": {
+        "language": "zh-CN",
+        "timezone": "Asia/Shanghai",
+        "screen": "1920x1080",
+        "referrer": "https://experimental-self.vercel.app/",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+      }
+    },
     {
       "slug": "circuit-board",
       "title": "circuit-board",
