@@ -1,5 +1,5 @@
 {
-  "totalVisits": 34,
+  "totalVisits": 35,
   "backgrounds": {
     "constellation-field": {
       "title": "Constellation Field",
@@ -140,9 +140,32 @@
       "path": "/background/geometry/architectural-blueprint/index.html",
       "visits": 2,
       "lastVisitAt": "2026-12-30T07:16:06.726Z"
+    },
+    "contour-mountain-map": {
+      "title": "Contour Mountain Map",
+      "category": "nature",
+      "path": "/background/nature/contour-mountain-map/index.html",
+      "visits": 1,
+      "lastVisitAt": "2026-12-30T07:16:10.301Z"
     }
   },
   "latest": [
+    {
+      "slug": "contour-mountain-map",
+      "title": "Contour Mountain Map",
+      "category": "nature",
+      "path": "/background/nature/contour-mountain-map/index.html",
+      "visitorId": "8785ac56-589b-4f6b-bd60-aa853639ad86",
+      "embedded": false,
+      "visitedAt": "2026-12-30T07:16:10.301Z",
+      "publicInfo": {
+        "language": "zh-CN",
+        "timezone": "Asia/Shanghai",
+        "screen": "1920x1080",
+        "referrer": "https://experimental-self.vercel.app/",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+      }
+    },
     {
       "slug": "architectural-blueprint",
       "title": "Architectural Blueprint",
