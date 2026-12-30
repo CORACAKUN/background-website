@@ -1,5 +1,5 @@
 {
-  "totalVisits": 37,
+  "totalVisits": 38,
   "backgrounds": {
     "constellation-field": {
       "title": "Constellation Field",
@@ -154,9 +154,32 @@
       "path": "/background/space/digital-globe/index.html",
       "visits": 1,
       "lastVisitAt": "2026-12-30T07:16:21.917Z"
+    },
+    "radar-system": {
+      "title": "Radar System",
+      "category": "geometry",
+      "path": "/background/geometry/radar-system/index.html",
+      "visits": 1,
+      "lastVisitAt": "2026-12-30T07:16:28.217Z"
     }
   },
   "latest": [
+    {
+      "slug": "radar-system",
+      "title": "Radar System",
+      "category": "geometry",
+      "path": "/background/geometry/radar-system/index.html",
+      "visitorId": "8785ac56-589b-4f6b-bd60-aa853639ad86",
+      "embedded": false,
+      "visitedAt": "2026-12-30T07:16:28.217Z",
+      "publicInfo": {
+        "language": "zh-CN",
+        "timezone": "Asia/Shanghai",
+        "screen": "1920x1080",
+        "referrer": "https://experimental-self.vercel.app/",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+      }
+    },
     {
       "slug": "digital-globe",
       "title": "Digital Globe",
